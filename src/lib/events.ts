@@ -24,6 +24,8 @@ export type DivineEvent = {
   cost?: string;
   description: string;
   image?: string;
+  /** Optional event flyer, shown full size on the event page. */
+  flyer?: string;
   /** Checkout link from GoHighLevel, Stripe, Square, etc. Empty = free sign-up. */
   paymentLink?: string;
   soldOut?: boolean;

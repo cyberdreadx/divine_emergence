@@ -118,7 +118,7 @@ const EventSignup = () => {
               {event.eventType && (
                 <span className="text-gold font-sans text-xs uppercase tracking-[0.3em] block mb-4">{event.eventType}</span>
               )}
-              <h1 className="font-serif text-4xl md:text-5xl text-foreground leading-[1.08] mb-6">{event.title}</h1>
+              <h1 className="font-serif text-4xl md:text-5xl text-foreground leading-[1.08] mb-6">{event.title.trim()}</h1>
               <ul className="space-y-3 text-muted-foreground mb-8">
                 <li className="flex items-start gap-3">
                   <CalendarHeart className="w-5 h-5 text-gold/80 mt-0.5 shrink-0" strokeWidth={1.5} />
@@ -145,6 +145,12 @@ const EventSignup = () => {
                 <img src={event.image} alt={event.title} className="w-full aspect-[4/3] object-cover rounded-3xl ring-1 ring-white/10 mb-8" />
               )}
               <p className="text-muted-foreground leading-relaxed whitespace-pre-line">{event.description.trim()}</p>
+              {event.flyer && (
+                <a href={event.flyer} target="_blank" rel="noopener noreferrer" className="block mt-8 group" aria-label="Open the event flyer full size">
+                  <img src={event.flyer} alt={`${event.title} flyer`} className="w-full h-auto rounded-3xl ring-1 ring-white/10 group-hover:ring-gold/40 transition" loading="lazy" />
+                  <span className="block mt-2 text-xs text-muted-foreground text-center">Tap the flyer to view it full size</span>
+                </a>
+              )}
             </section>
 
             <section className="md:sticky md:top-28 self-start rounded-3xl border border-gold/25 bg-card p-6 md:p-8">

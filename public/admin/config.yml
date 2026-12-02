@@ -37,6 +37,7 @@ collections:
           - { label: "Menu: Events", name: linkEvents, widget: string }
           - { label: "Menu: Free Ebook", name: linkEbook, widget: string }
           - { label: "Menu: Blog", name: linkBlog, widget: string }
+          - { label: "Menu: Podcasts", name: linkPodcasts, widget: string }
           - { label: "Button label (desktop)", name: ctaLabel, widget: string }
           - { label: "Button label (mobile)", name: ctaLabelMobile, widget: string }
 
@@ -660,6 +661,7 @@ collections:
       - { label: "Cost", name: cost, widget: string, required: false, hint: "Shown as written, e.g. $45 or Free." }
       - { label: "Short description", name: description, widget: text, hint: "A few sentences about the event. Press Enter for a new line." }
       - { label: "Photo (optional)", name: image, widget: image, required: false }
+      - { label: "Flyer (optional)", name: flyer, widget: image, required: false, hint: "Upload your event flyer (an image: JPG or PNG). It shows full size on the event page, and people can tap it to open it." }
       - { label: "Payment link", name: paymentLink, widget: string, required: false, hint: "Paste the checkout link from GoHighLevel (Payments > Payment Links), Stripe or Square. After entering their name, email and phone, people are sent here to pay. Leave empty for a free event." }
       - { label: "Sold out", name: soldOut, widget: boolean, default: false, required: false }
       - { label: "Show on website", name: published, widget: boolean, default: true, required: false, hint: "Switch off to hide this event without deleting it." }

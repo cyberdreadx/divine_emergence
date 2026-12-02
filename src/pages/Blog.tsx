@@ -49,7 +49,7 @@ export const BlogList = () => {
                 {p.image && <img src={p.image} alt="" className="w-full aspect-[16/10] object-cover" loading="lazy" />}
                 <div className="p-6 md:p-7 flex-1 flex flex-col">
                   <span className="text-xs uppercase tracking-[0.2em] text-gold/80 mb-3">{longDate(p.date)}</span>
-                  <h2 className="font-serif text-2xl text-foreground leading-snug mb-3 group-hover:text-gold transition-colors">{p.title}</h2>
+                  <h2 className="font-serif text-2xl text-foreground leading-snug mb-3 group-hover:text-gold transition-colors">{p.title.trim()}</h2>
                   <p className="text-muted-foreground leading-relaxed flex-1">{p.summary?.trim() || excerpt(p.body)}</p>
                   <span className="mt-5 inline-flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-foreground group-hover:text-gold">
                     Read more <ArrowRight className="w-4 h-4" />

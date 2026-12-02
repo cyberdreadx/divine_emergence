@@ -38,7 +38,7 @@ const Podcasts = () => {
                       {p.image && <img src={p.image} alt="" className="w-28 h-28 rounded-2xl object-cover ring-1 ring-white/10 shrink-0" loading="lazy" />}
                       <div className="flex-1 min-w-0">
                         <span className="text-gold text-xs uppercase tracking-[0.25em]">{p.show}</span>
-                        <h2 className="font-serif text-2xl md:text-3xl text-foreground leading-snug mt-2 mb-2">{p.title}</h2>
+                        <h2 className="font-serif text-2xl md:text-3xl text-foreground leading-snug mt-2 mb-2">{p.title.trim()}</h2>
                         {p.date && <p className="text-sm text-muted-foreground mb-3">{longDate(p.date)}</p>}
                         {p.description && <p className="text-muted-foreground leading-relaxed whitespace-pre-line">{p.description.trim()}</p>}
                       </div>

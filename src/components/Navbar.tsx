@@ -19,6 +19,7 @@ const routeLinks = [
   { label: content.linkRetreat, to: "/reverence-retreat" },
   { label: content.linkEvents, to: "/events" },
   { label: content.linkBlog, to: "/blog" },
+  { label: content.linkPodcasts, to: "/podcasts" },
   { label: content.linkEbook, to: "/ebook" },
 ];
 
@@ -40,12 +41,12 @@ const Navbar = () => {
           />
         </Link>
 
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-5 xl:gap-8">
           {sectionLinks.map((l) => (
             <a
               key={l.label}
               href={sectionHref(l.hash)}
-              className="text-muted-foreground text-xs tracking-[0.18em] uppercase hover:text-foreground transition-colors"
+              className="whitespace-nowrap text-muted-foreground text-xs tracking-[0.14em] xl:tracking-[0.18em] uppercase hover:text-foreground transition-colors"
             >
               {l.label}
             </a>
@@ -55,7 +56,7 @@ const Navbar = () => {
             <Link
               key={l.to}
               to={l.to}
-              className="text-muted-foreground text-xs tracking-[0.18em] uppercase hover:text-foreground transition-colors"
+              className="whitespace-nowrap text-muted-foreground text-xs tracking-[0.14em] xl:tracking-[0.18em] uppercase hover:text-foreground transition-colors"
             >
               {l.label}
             </Link>
@@ -65,7 +66,7 @@ const Navbar = () => {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-5 py-2 rounded-full bg-gradient-to-r from-gold to-blush text-blush-foreground text-xs tracking-[0.16em] uppercase font-medium shadow-lg shadow-gold/10 hover:brightness-110 transition"
+            className="whitespace-nowrap px-5 py-2 rounded-full bg-gradient-to-r from-gold to-blush text-blush-foreground text-xs tracking-[0.16em] uppercase font-medium shadow-lg shadow-gold/10 hover:brightness-110 transition"
           >
             {content.ctaLabel}
           </a>
@@ -73,7 +74,7 @@ const Navbar = () => {
 
         <button
           onClick={() => setOpen(!open)}
-          className="md:hidden text-foreground"
+          className="lg:hidden text-foreground"
           aria-label="Toggle menu"
         >
           {open ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -81,7 +82,7 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="md:hidden bg-background/95 backdrop-blur-md border-t border-white/10 px-6 py-5 space-y-4">
+        <div className="lg:hidden bg-background/95 backdrop-blur-md border-t border-white/10 px-6 py-5 space-y-4">
           {sectionLinks.map((l) => (
             <a
               key={l.label}
