@@ -1,30 +1,15 @@
 {
-  "cardDesc": "Breath is the most direct path to a healthy and regulated system. Professionally led breathwork sessions are intended to support your stress response and help clear stored emotion.",
+  "slug": "breathwork",
+  "title": "Breathwork",
+  "eyebrow": "The Natural Way to Regulate and Transform",
+  "cardDesc": "Breath is the most direct path to a healthy and regulated system. Professionally led breathwork sessions are intended to support your stress responses, overcome anxiety, and help clear stored emotion.",
+  "headline": "What is breathwork and how do we use it?",
+  "intro": "Breathwork is using your breath in specific ways to change how your body and mind respond to life. \n\nWe use different styles for different seasons of life. Calming breathwork helps with stress and anxiety. Functional breathwork builds energy and helps your body handle physical ailments much easier. Circular breathing opens up deeper sessions that give emotion room to move. In private coaching, group events, and retreats, I guide you through the style that fits where you are, with a strong focus on regulation and transformation.\n\nMost people are never taught how to breathe, or how to change their state with breath alone. Most are just handed a prescription. That’s where I come in.",
+  "image": "https://assets.cdn.filesafe.space/Xf8ncPOdulMSwnurGzU0/media/6af23384ac5a20a1b0b262f1.jpg",
   "body": [
     "Breathwork is for everyone. Your breath is the one tool you always have with you, and it affects nearly every system in your body. You don’t need to be spiritual, flexible, or even into wellness. You just need lungs and a willingness to show up.",
     "For people managing anxiety, it offers natural support. For those working with their doctor to come off antidepressants, it can be a powerful tool alongside that process. Breathwork can also support neuroplasticity, helping your brain build new, healthy patterns over time."
   ],
-  "ctaLabel": "Book a session",
-  "approach": {
-    "title": "What sets this apart",
-    "features": [
-      {
-        "title": "Relaxing",
-        "text": "Pranayama and yogic techniques that downshift the autonomic nervous system, quiet the stress response, and ease anxiety into rest."
-      },
-      {
-        "title": "Activating",
-        "text": "Functional breathwork that builds CO2 tolerance, resilience, and clean energy, training your system to meet stress without tipping into overwhelm."
-      },
-      {
-        "title": "Trauma releasing",
-        "text": "Influenced by holotropic breathing, deep conscious connected breath accesses stored trauma layers and moves emotion the thinking mind cannot reach."
-      }
-    ]
-  },
-  "eyebrow": "The Natural Way to Regulate and Transform",
-  "slug": "breathwork",
-  "intro": "Breathwork is using your breath in specific ways to change how your body and mind respond to life. Breathing is one of the few automatic functions you can also control. Slow it down and your body calms. Speed it up with guidance and you build energy. Go deeper for longer, and you can release years of stored emotion, unhealthy patterns, and trauma.\n\nWe use different styles for different seasons of life. Calming breathwork helps with stress and anxiety. Functional breathwork builds energy and helps your body handle physical stress a little easier. Circular breathing opens up deeper sessions that give emotion room to move. In private coaching, group events, and retreats, I guide you through the style that fits where you are, with a strong focus on nervous system regulation.\n\nMost people are never taught how to breathe, or how to change their state with breath alone. Most are just handed a prescription. That’s where I come in.",
   "sections": [
     {
       "heading": "The three realms of breathwork",
@@ -52,15 +37,23 @@
       ]
     }
   ],
-  "imageAlt": "A guided breathwork session",
-  "gallery": [
-    "/offerings/breathwork-2.webp",
-    "/offerings/breathwork-3.webp",
-    "https://assets.cdn.filesafe.space/Xf8ncPOdulMSwnurGzU0/media/6af2363d12958b0af377edcf.jpeg"
-  ],
-  "headline": "What is breathwork and how do we use it?",
-  "title": "Breathwork",
-  "image": "https://assets.cdn.filesafe.space/Xf8ncPOdulMSwnurGzU0/media/6af23384ac5a20a1b0b262f1.jpg",
+  "approach": {
+    "title": "What sets this apart",
+    "features": [
+      {
+        "title": "Relaxing",
+        "text": "Pranayama and yogic techniques that downshift the autonomic nervous system, quiet the stress response, and ease anxiety into rest."
+      },
+      {
+        "title": "Activating",
+        "text": "Functional breathwork that builds CO2 tolerance, resilience, and clean energy, training your system to meet stress without tipping into overwhelm."
+      },
+      {
+        "title": "Trauma releasing",
+        "text": "Influenced by holotropic breathing, deep conscious connected breath accesses stored trauma layers and moves emotion the thinking mind cannot reach."
+      }
+    ]
+  },
   "benefits": {
     "title": "What breathwork can do",
     "items": [
@@ -70,5 +63,12 @@
       "Strengthen your immune system",
       "Increase body awareness and resilience"
     ]
-  }
+  },
+  "gallery": [
+    "/offerings/breathwork-2.webp",
+    "/offerings/breathwork-3.webp",
+    "https://assets.cdn.filesafe.space/Xf8ncPOdulMSwnurGzU0/media/6af2363d12958b0af377edcf.jpeg"
+  ],
+  "imageAlt": "A guided breathwork session",
+  "ctaLabel": "Book a session"
 }
