@@ -54,7 +54,7 @@ export function longDate(iso: string) {
 }
 
 /**
- * A player URL for links from Spotify, Apple Podcasts or YouTube, so the
+ * A player URL for links from Spotify, Apple Podcasts, YouTube or Vimeo, so the
  * episode can play right on the page. Other links just get a Listen button.
  */
 export function embedUrl(link: string): string | null {
@@ -67,12 +67,17 @@ export function embedUrl(link: string): string | null {
     }
     if (host === "podcasts.apple.com") return `https://embed.podcasts.apple.com${u.pathname}${u.search}`;
     if (host === "youtube.com" || host === "m.youtube.com") {
-      const v = u.searchParams.get("v");
-      return v ? `https://www.youtube-nocookie.com/embed/${v}` : null;
+      // watch?v=ID, /shorts/ID, /embed/ID, /live/ID
+      const v = u.searchParams.get("v") || u.pathname.match(/^\/(?:shorts|embed|live)\/([^/?#]+)/)?.[1];
+      return v && /^[A-Za-z0-9_-]{6,20}$/.test(v) ? `https://www.youtube-nocookie.com/embed/${v}` : null;
     }
     if (host === "youtu.be") {
       const v = u.pathname.slice(1).split("/")[0];
-      return v ? `https://www.youtube-nocookie.com/embed/${v}` : null;
+      return /^[A-Za-z0-9_-]{6,20}$/.test(v) ? `https://www.youtube-nocookie.com/embed/${v}` : null;
+    }
+    if (host === "vimeo.com" || host === "player.vimeo.com") {
+      const id = u.pathname.match(/(?:^|\/)(\d{5,12})(?:\/|$)/)?.[1];
+      return id ? `https://player.vimeo.com/video/${id}` : null;
     }
   } catch {
     // Not a valid URL: no player.

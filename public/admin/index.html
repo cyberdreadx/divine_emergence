@@ -9,5 +9,18 @@
   <body>
     <!-- Decap CMS: a friendly editor that saves changes back to the website's code. -->
     <script src="https://unpkg.com/decap-cms@^3.8.0/dist/decap-cms.js"></script>
+    <script>
+      // "Video" button in the blog post editor: paste a YouTube or Vimeo link
+      // and it plays inside the post on the website.
+      CMS.registerEditorComponent({
+        id: "video",
+        label: "Video",
+        fields: [{ name: "url", label: "Video link (YouTube or Vimeo)", widget: "string" }],
+        pattern: /^\{%\s*video\s+(\S+)\s*%\}$/,
+        fromBlock: (match) => ({ url: match[1] }),
+        toBlock: (data) => "{% video " + String(data.url || "").trim() + " %}",
+        toPreview: (data) => "<p>Video: " + String(data.url || "").replace(/</g, "&lt;") + "</p>",
+      });
+    </script>
   </body>
 </html>

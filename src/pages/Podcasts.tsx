@@ -50,7 +50,7 @@ const Podcasts = () => {
                         loading="lazy"
                         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"
                         sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-popups-to-escape-sandbox"
-                        className={`mt-6 w-full rounded-2xl border-0 ${player.includes("youtube") ? "aspect-video" : "h-[175px]"}`}
+                        className={`mt-6 w-full rounded-2xl border-0 ${/youtube|vimeo/.test(player) ? "aspect-video" : "h-[175px]"}`}
                       />
                     )}
                     <a
