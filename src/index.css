@@ -164,3 +164,8 @@
 .de-prose blockquote { border-left: 2px solid hsl(var(--gold) / 0.6); padding-left: 1.25em; font-family: 'Playfair Display', serif; font-style: italic; color: hsl(var(--foreground)); font-size: 1.25rem; }
 .de-prose img { border-radius: 1.25rem; width: 100%; }
 .de-prose hr { border-color: hsl(0 0% 100% / 0.1); margin: 2.5em 0; }
+.de-prose .de-video { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 1.25rem; overflow: hidden; background: #000; }
+.de-prose .de-video iframe, .de-prose .de-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.de-prose .de-video--audio { aspect-ratio: auto; height: 175px; background: transparent; }
+.de-prose .de-video--file { aspect-ratio: auto; }
+.de-prose .de-video--file video { position: static; height: auto; max-height: 80vh; }

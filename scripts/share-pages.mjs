@@ -62,7 +62,7 @@ const blogPages = () => {
   } catch {
     return [];
   }
-  const plain = (md = "") => md.replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[#>*_`~-]+/g, " ").replace(/\s+/g, " ").trim();
+  const plain = (md = "") => md.replace(/\{%\s*video\s+\S+\s*%\}/gi, "").replace(/^\s*<?https?:\/\/\S+>?\s*$/gm, "").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[#>*_`~-]+/g, " ").replace(/\s+/g, " ").trim();
   return names
     .map((n) => ({ id: n.replace(/\.json$/, ""), p: JSON.parse(readFileSync(new URL(n, dir), "utf8")) }))
     .filter(({ p }) => p.published !== false && p.title && p.body)

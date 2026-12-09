@@ -684,7 +684,7 @@ collections:
       - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
       - { label: "Short summary (optional)", name: summary, widget: text, required: false, hint: "Shown on the blog page and in link previews. Leave empty to use the start of the post." }
       - { label: "Cover photo (optional)", name: image, widget: image, required: false }
-      - { label: "Post", name: body, widget: markdown, hint: "Write freely. Use the toolbar for headings, bold, lists, links, quotes and photos." }
+      - { label: "Post", name: body, widget: markdown, hint: "Write freely. Use the toolbar for headings, bold, lists, links, quotes and photos. To add a video, tap + and choose Video, then paste a YouTube or Vimeo link (or paste the link on its own line)." }
       - { label: "Show on website", name: published, widget: boolean, default: true, required: false }
 
   - name: podcasts
